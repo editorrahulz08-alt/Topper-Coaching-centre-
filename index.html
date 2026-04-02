@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Topers Tuition Center</title>
+  <style>
+  body{
+    margin:0;
+    background:white;
+    background-size:cover;
+    width:100%;
+  }
+  .nav{
+    display:flex;
+    justify-content: space-between;
+    align-items:center;
+    padding:12px 43px;
+    position:fixed;
+    top:0;
+    width:100%;
+    background:blue;
+  }
+  .menu{
+    display:none;
+    flex-direction: column;
+    width:100%;
+  }
+  .show{
+    display:flex;
+    background:linear-gradient(rgba(0,0,0,0.1),rgba(0,0,0,0.2)),url(image_search_1774963970317.jpg);
+    border-radius:23px;
+    border:2px solid teal;
+    animation:slideDown 0.7s ease;
+  }
+  @keyframes slideDown{
+    from{
+      opacity:0;
+      transform:translateY(-15px);
+    }
+    to{
+      opacity:1;
+      transform:translateY(0);
+    }
+  }
+  
+  .menu a{
+    background:blue;
+    color: white;
+    padding:12px 24px;
+    width:10%;
+    margin:10px;
+    border-radius:20px;
+    text-decoration:none;
+  }
+  .nav button{
+    background:none;
+    color:white;
+    padding:12px;
+    margin:auto;
+    font-size:45px;
+    border:none;
+    border-radius:50%;
+  }
+  .logo{
+    display:flex;
+    align-items:center;
+    gap:13px;
+  }
+  .logo img{
+    width:130px;
+    border-radius:50%;
+  }
+  .logo-hero{
+    display:flex;
+    justify-content:center;
+    align-items: center;
+    gap:23px;
+    height:40vh;
+  }
+  .text{
+    margin:23px;
+    font-size:27px;
+    width:100%;
+    color:blue;
+  }
+  .logo-hero img{
+    width:400px;
+    border-radius:50%;
+    margin:16px;
+    border:10px solid blue;
+    box-shadow:0 2px 12px rgba(37, 34, 35, 0.4);
+  }
+  .tuition img{
+    width:100%;
+    border:3px solid green;
+    
+  }
+  .text1{
+    font-size:38px;
+    color:white;
+    background:green;
+    font-family:arial;
+   text-align: center;
+   padding:12px;
+  }
+  .text1 img{
+    width:100%;
+    border:lightblue;
+  }
+  .footer{
+    background:blue;
+    padding:50px;
+    text-align:center;
+    color:white;
+    margin-top:5vh;
+  }
+  @media (max-width:600px){
+    
+    .nav{
+      flex-direction: column;
+    }
+    .logo{
+      flex-direction: column;
+      align-items:center;
+      font-size:11px;
+      gap:0;
+    }
+    .text{
+      width:200px;
+    }
+    .menu a{
+      width:100%;
+    }
+    .show{
+      flex-direction: column;
+    }
+    .logo-hero{
+      display:flex;
+      justify-content:center;
+      text-align: center;
+      margin:34px;
+      margin-top:300px;
+    }
+    .logo-hero img{
+      width:200px;
+      margin:auto;
+    }
+    
+  }
+  </style>
+</head>
+<script> 
+function toggleMenu(){
+  var menu=document.getElementById("menu");
+  menu.classList.toggle("show");
+}
+</script>
+<body>
+  <div class="nav">
+    <div class="logo">
+      <img src="image_search_1774966041467.jpg">
+      <h1 style="color:white;">Toppers Coaching Centre</h1>
+    </div>
+    <button onclick="toggleMenu()">☰</button>
+    <div class="menu" id="menu">
+      <a href="index.html">Home</a>
+      <a href="contact.html">Contact</a>
+      <a href="about.html">About</a>
+      </div>
+  </div>
+<div class="logo-hero">
+  <div class="text">
+  <h1>Classes available from 10th to 12th.</h1>
+  </div>
+  <img src="image_search_1774963888651.jpg">
+  </div>
+  <div class="tuition">
+    <img src="tuition pic.jpg">
+  </div>
+  <div class="text1">
+    <h2>Class Days</h2> 
+    <h5>•SUNDAY</h5>
+    <h5>•TUESDAY</h5>
+    <h5>•THURSDAY</h5>
+    <h5>•SATURDAY</h5>
+
+    <img src="fresh start.jpg">
+  </div>
+  <div class="footer">
+    <h2>toppercoachingcenter@gmail.com</h2>
+    <h3>ESDT-2017</h3>
+    <p>Official handling by tcc</p>
+  </div>
+</body>
+</html>

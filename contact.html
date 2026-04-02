@@ -1,0 +1,270 @@
+<!DOCTYPE HTML>
+<html>
+  <head>
+    <title>Topper Coaching Centre</title>
+    <style>
+    body{
+      background: white;
+      background-size:cover;
+      width:100%;
+      height:100vh;
+      margin:0;
+    }
+      .nav{
+    display:flex;
+    justify-content: space-between;
+    align-items:center;
+    padding:12px 43px;
+    position:fixed;
+    top:0;
+    width:100%;
+    background:blue;
+  }
+  .menu{
+    display:none;
+    flex-direction: column;
+    width:100%;
+  }
+  .show{
+    display:flex;
+    background:linear-gradient(rgba(0,0,0,0.1),rgba(0,0,0,0.2)),url(image_search_1774963970317.jpg);
+    border-radius:23px;
+    border:2px solid teal;
+    animation:slideDown 0.7s ease;
+  }
+  @keyframes slideDown{
+    from{
+      opacity:0;
+      transform:translateY(-15px);
+    }
+    to{
+      opacity:1;
+      transform:translateY(0);
+    }
+  }
+  
+  .menu a{
+    background:blue;
+    color: white;
+    padding:12px 24px;
+    width:10%;
+    margin:10px;
+    border-radius:20px;
+    text-decoration:none;
+  }
+  .nav button{
+    background:none;
+    color:white;
+    padding:12px;
+    margin:auto;
+    font-size:45px;
+    border:none;
+    border-radius:50%;
+  }
+  .logo{
+    display:flex;
+    align-items:center;
+    gap:13px;
+  }
+  .logo img{
+    width:130px;
+    border-radius:50%;
+  }
+  .sec{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:20vh;
+    font-size:40px;
+    color: white ;
+  }
+  .tex{
+    display:flex;
+    justify-content: center;
+    align-items:center;
+    height:21vh;
+  }
+  .text{
+    color:blue;
+    text-align:center;
+    font-size:40px;
+  }
+  .sec img{
+    width:100%;
+    border:2px solid green;
+  }
+  .edu{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin-top:13vh;
+    gap:21px;
+  }
+  .edu a{
+    background:green;
+    color:white;
+    padding:12px 34px;
+    text-decoration:none;
+    border-radius:20px;
+    border:none;
+    font-size:40px;
+    cursor:pointer;
+  }
+  .edu img{
+    width:50%;
+  }
+  .tech{
+    background:green;
+    color:white;
+    padding:24px;
+    text-align: center;
+    font-size:27px;
+  }
+  .content{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:1px;
+    margin-top:73px;
+  }
+  .card{
+    background:blue;
+    color:white;
+    padding:12px 50px;
+    margin:10px;
+    border-radius:20px;
+    font-size:20px;
+    text-align:center;
+    transition:0.4s ease;
+  }
+  .card:hover{
+    transform: translateY(-13px)scale(1.1);
+  }
+  .content img{
+    width:140px;
+    border-radius:50%;
+    border:3px solid yellow;
+  }
+  .footer{
+    color:white;
+    background:gray;
+    text-align:center;
+    padding:23px;
+    margin-top:6vh;
+  }
+  @media (max-width:600px){
+    .menu{
+      display:none;
+      flex-direction: column;
+      width:100%;
+    }
+    .logo img{
+      width:50px;
+    }
+    .nav button {
+    flex-direction: column;
+    }
+    .sec{
+      display:flex;
+      flex-direction: column;
+    }
+  }
+    </style>
+  </head>
+  <script>
+  function menu(){
+    let menu=document.getElementById("menu");
+    menu.classList.toggle("show");
+  }
+  </script>
+  <body>
+    <div class="nav">
+      <div class="logo">
+        <img src="image_search_1774966041467.jpg">
+        <h1 style="color:white;">Topper Coaching Centre </h1>
+      </div>
+      <button onclick="menu()">☰</button>
+      <div class="menu"id="menu">
+        <a href="index.html">Home</a>
+        <a href="contact.html">Contact</a>
+        <a href="about.html">About</a>
+      </div>
+    </div>
+    <div class="tex">
+        <div class="text">
+          <h2>Tuition will be available in </h2>
+        </div>
+    </div>
+        <div class="sec">
+        <img src="tuitionwedb7272.jpg">
+        </div>
+        <div class="edu">
+          <a href="about.html">ADMISSION OPEN</a>
+          <h2>2 April</h2>
+          <img src="education 63.png">
+        </div>
+        <div class="tech">
+          <h1>🧑🏻‍🏫 All <span style="color:blue">Teacher</span></h1>
+        </div>
+        <div class="content">
+        <div class="card">
+          <img src="Picsart_26-04-01_15-23-41-078.jpg">
+          <h2>Prashant Kirad</h2>
+          <h5>Science ITT</h5>
+          <h3>Subjects;</h3>
+          <p>•SCIENCE🧪</p>
+          <h4>Tech only Sunday</h4>
+        </div>
+  <div class="card">
+    <img src="Picsart_26-04-01_15-23-41-078.jpg">
+    <h2>Rahul Chahar</h2>
+    <h5>ARTS JEET</h5>
+    <h3>Subjects;</h3>
+    <p>•ARTS 🎭</p>
+    <h4>Tech only Tuesday</h4>
+  </div>
+  
+  <div class="card">
+    <img src="IMG_20260401_190453.jpg">
+    <h2>Riya Sharma</h2>
+    <h5>Commerce ITT&NEET</h5>
+    <h3>Subjects;</h3>
+    <p>•Commerce 🗳️</p>
+    <h4>Tech only Thursday</h4>
+  </div>
+        </div>
+        <div class="content">
+  <div class="card">
+    <img src="IMG_20260401_190453.jpg">
+    <h2>Sannu Khan</h2>
+    <h5>Commerce ITT&NEET</h5>
+    <h3>Subjects;</h3>
+    <p>•Commerce 🗳️</p>
+    <h4>Tech only Thursday</h4>
+  </div>
+</div>
+<div class="footer">
+  <h4>toppercoachingcenter@gmail.com</h4>
+  </div>
+  </body>
+</html>
+
+
+
+
+
+
+    
+    
+
+
+
+
+        
+        
+
+        
+
+
+
+     
